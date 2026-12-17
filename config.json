@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "channels": [
+    {
+      "jid": "120363422539335607@newsletter",
+      "enabled": true,
+      "target_followers": 100000,
+      "auto_react": "❤️"
+    }
+  ]
+}
